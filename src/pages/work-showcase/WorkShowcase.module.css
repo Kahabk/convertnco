@@ -43,50 +43,9 @@
   pointer-events: none;
 }
 
-.mobileShowcaseIntro { display: none; }
-
 @media (max-width: 767px) {
   .embeddedPage.heroOnlyPage::before { display: none; }
   .embeddedPage .workGallerySection { padding-top: 4rem; }
-
-  .mobileShowcaseIntro {
-    display: block;
-    width: min(100%, 34rem);
-    margin: 0 auto 4.5rem;
-    padding: 0 0.5rem;
-    text-align: center;
-  }
-
-  .mobileShowcaseEyebrow {
-    margin: 0 0 1.1rem;
-    color: rgba(255, 255, 255, 0.5);
-    font-size: 0.68rem;
-    font-weight: 620;
-    letter-spacing: 0.17em;
-    line-height: 1.45;
-    text-transform: uppercase;
-  }
-
-  .mobileShowcaseIntro h2 {
-    margin: 0;
-    color: #f5f3ef;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-size: clamp(3rem, 14vw, 4.5rem);
-    font-weight: 300;
-    letter-spacing: -0.06em;
-    line-height: 0.9;
-    text-wrap: balance;
-  }
-
-  .mobileShowcaseDescription {
-    max-width: 31rem;
-    margin: 1.5rem auto 0;
-    color: rgba(255, 255, 255, 0.62);
-    font-size: 1rem;
-    line-height: 1.65;
-  }
-
-  .mobileShowcaseIntro .auditButton { margin-top: 1.75rem; }
 }
 
 .page h1,

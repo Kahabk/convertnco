@@ -4,10 +4,6 @@ import Headline from "@/src/components/Headline";
 import styles from "./WorkShowcase.module.css";
 
 const zipoProductScene = new URL("../../../Scene 1.webp", import.meta.url).href;
-const pottedHeadScene = new URL(
-  "../../../Potted Head App in Cinematic Phone Scene.webp",
-  import.meta.url,
-).href;
 
 const items: FlexCarouselItem[] = [
   {
@@ -54,8 +50,8 @@ const items: FlexCarouselItem[] = [
     subtitle: "E-commerce Product Design",
   },
   {
-    src: pottedHeadScene,
-    alt: "The Potted Head shopping app displayed on a floating phone among dark cinematic rock formations.",
+    src: "/images/portfolio/potted-head-ui-showcase.webp",
+    alt: "Four mobile screens from The Potted Head shopping experience displayed over a dark orange landscape.",
     title: "The Potted Head",
     subtitle: "Mobile Commerce",
   },
@@ -109,17 +105,7 @@ export default function ShowcaseSection() {
   const [supportsWebGL2] = useState(detectEnhancedCarousel);
 
   return (
-    <section className={styles.workGallerySection} aria-labelledby="selected-work-title">
-      <header className={styles.mobileShowcaseIntro}>
-        <p className={styles.mobileShowcaseEyebrow}>Independent Shopify design studio</p>
-        <h2>Shopify stores built to convert, not just launch.</h2>
-        <p className={styles.mobileShowcaseDescription}>
-          We design and build high-performance storefronts for ambitious brands.
-          Clearer journeys, stronger stories, and fewer reasons to leave.
-        </p>
-        <a className={styles.auditButton} href="/cro-audit">Get A Free Store Audit</a>
-      </header>
-
+    <section className={styles.workGallerySection} aria-label="Selected work">
       <div className={styles.workGalleryInner}>
         <div
           className={styles.showcaseCarouselStage}

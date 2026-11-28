@@ -21,9 +21,9 @@ const imagePresentation: Record<
     mobileImage: "/images/portfolio/zipo-product-scene-mobile.webp",
   },
   "potted-head-primary": {
-    width: 1658,
-    height: 949,
-    mobileImage: "/images/portfolio/potted-head-mobile.webp",
+    width: 2796,
+    height: 1657,
+    mobileImage: "/images/portfolio/potted-head-ui-showcase-mobile.webp",
   },
   "shifa-primary": {
     width: 1435,

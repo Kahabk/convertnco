@@ -13,11 +13,6 @@ export type PortfolioProject = {
 };
 
 const zipoProductScene = new URL("../../Scene 1.webp", import.meta.url).href;
-const pottedHeadScene = new URL(
-  "../../Potted Head App in Cinematic Phone Scene.webp",
-  import.meta.url,
-).href;
-
 export const projects: PortfolioProject[] = [
   {
     id: "mpr-sportswear",
@@ -47,8 +42,8 @@ export const projects: PortfolioProject[] = [
     category: "Mobile Commerce",
     description: "A cinematic mobile shopping experience that presents plants with bold product storytelling and a focused purchase journey.",
     tags: ["E-commerce", "Mobile Design", "UI/UX"],
-    image: pottedHeadScene,
-    imageAlt: "The Potted Head shopping app displayed on a floating phone among dark cinematic rock formations",
+    image: "/images/portfolio/potted-head-ui-showcase.webp",
+    imageAlt: "Four mobile screens from The Potted Head shopping experience displayed over a dark orange landscape",
   },
   {
     id: "shifa",

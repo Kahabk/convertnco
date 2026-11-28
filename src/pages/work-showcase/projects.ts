@@ -12,11 +12,6 @@ const dressStoreImage = new URL(
 ).href;
 const secondWorkImage = new URL("../../../Group 1.png", import.meta.url).href;
 const thirdWorkImage = new URL("../../../Scene 1.webp", import.meta.url).href;
-const fourthWorkImage = new URL(
-  "../../../Potted Head App in Cinematic Phone Scene.webp",
-  import.meta.url,
-).href;
-
 export type WorkGalleryProject = {
   image: string;
   label: string;
@@ -26,7 +21,7 @@ export const workGalleryProjects: WorkGalleryProject[] = [
   { image: "/work/work-1.png", label: "Commerce, Refined" },
   { image: "/work/work-2.png", label: "Objects of Desire" },
   { image: thirdWorkImage, label: "Built for Momentum" },
-  { image: fourthWorkImage, label: "Designed to Perform" },
+  { image: "/images/portfolio/potted-head-ui-showcase.webp", label: "Designed to Perform" },
   { image: "/design-sense.png", label: "Our Design Sense" },
 ];
 
