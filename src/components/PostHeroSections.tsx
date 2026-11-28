@@ -57,11 +57,6 @@ const LOGOS = [
   src: assetUrl(`logos/${fileName}`),
 }));
 
-const STORY_IMAGE = new URL(
-  "../../imgeasset/2b8cce776b5f51248b9e159e2f7d3245.jpg",
-  import.meta.url,
-).href;
-
 const SERVICES = [
   ["01", "Shopify websites", "Premium storefronts engineered for conversion and scale"],
   ["02", "AI automation", "Intelligent workflows for leads, support, operations and retention"],
@@ -238,24 +233,6 @@ export default function PostHeroSections({
               <p>{copy}</p>
             </article>
           ))}
-        </div>
-      </section>
-
-      <section className="storySection">
-        <div className="storyImage">
-          <img src={STORY_IMAGE} alt="Creative product study" loading="lazy" decoding="async" />
-        </div>
-        <div className="storyContent">
-          <p className="sectionKicker">Why it works</p>
-          <h2>Built to convert.<br />Automated to scale.</h2>
-          <p className="storyCopy">
-            Most agencies stop at launch. We unite the website, the workflows and the marketing so every part keeps improving after launch day.
-          </p>
-          <div className="storyStats">
-            <div><strong>01</strong><span>Connected partner</span></div>
-            <div><strong>04</strong><span>Core capabilities</span></div>
-            <div><strong>24/7</strong><span>AI workflows</span></div>
-          </div>
         </div>
       </section>
 

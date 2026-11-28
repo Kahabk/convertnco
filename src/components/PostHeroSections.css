@@ -13,8 +13,7 @@
 .capabilitiesSection { order: 4; }
 .automationSection { order: 5; }
 .processSection { order: 6; }
-.storySection { order: 7; }
-.quoteSection { order: 9; }
+.quoteSection { order: 7; }
 .studioSection { order: 10; }
 .contactSection { order: 11; }
 .siteFooter { order: 12; }
@@ -329,7 +328,6 @@
 }
 
 .capabilitiesIntro h2,
-.storyContent h2,
 .quoteSection blockquote {
   margin: 0;
   font-family: "Cormorant Garamond", Georgia, serif;
@@ -594,81 +592,6 @@
   margin: 0;
   color: rgba(245, 245, 242, 0.55);
   line-height: 1.65;
-}
-
-.storySection {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  min-height: 100vh;
-  background: #f5f5f2;
-}
-
-.storyImage {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: clamp(40px, 7vw, 120px);
-  background: #101010;
-}
-
-.storyImage img {
-  width: 100%;
-  max-height: 82vh;
-  display: block;
-  object-fit: contain;
-  filter: grayscale(1) drop-shadow(0 35px 70px rgba(0, 0, 0, 0.34));
-  transition: filter 0.5s ease;
-}
-
-.storyImage:hover img {
-  filter: grayscale(0) drop-shadow(0 35px 70px rgba(0, 0, 0, 0.34));
-}
-
-.storyContent {
-  padding: clamp(70px, 8vw, 130px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.storyContent h2 {
-  margin-top: 42px;
-  font-size: clamp(4rem, 6.8vw, 7.5rem);
-}
-
-.storyCopy {
-  max-width: 440px;
-  margin: 48px 0 70px;
-  font-family: "Inter", sans-serif;
-  font-size: 0.84rem;
-  line-height: 1.8;
-}
-
-.storyStats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  padding-top: 24px;
-  border-top: 1px solid rgba(17, 17, 15, 0.2);
-}
-
-.storyStats div {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.storyStats strong {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(2.2rem, 4vw, 4rem);
-  font-weight: 300;
-}
-
-.storyStats span {
-  font-family: "Inter", sans-serif;
-  font-size: 0.6rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .quoteSection {
@@ -1384,39 +1307,6 @@
     font-size: clamp(2rem, 8vw, 3.5rem);
   }
 
-  /* ---- Story Section ---- */
-  .storySection {
-    grid-template-columns: 1fr;
-    min-height: auto;
-  }
-
-  .storyImage {
-    min-height: 50vh;
-    padding: clamp(30px, 5vw, 60px);
-  }
-
-  .storyContent {
-    padding: 60px 6vw;
-  }
-
-  .storyContent h2 {
-    font-size: clamp(2.8rem, 10vw, 5rem);
-    margin-top: 28px;
-  }
-
-  .storyCopy {
-    max-width: 100%;
-    margin: 32px 0 48px;
-  }
-
-  .storyStats {
-    gap: 8px;
-  }
-
-  .storyStats strong {
-    font-size: clamp(1.6rem, 8vw, 3rem);
-  }
-
   /* ---- Quote Section ---- */
   .quoteSection {
     min-height: 50vh;
@@ -1538,10 +1428,6 @@
   .automationCopy h2,
   .processHeader h2 {
     font-size: clamp(2.2rem, 10vw, 3.8rem);
-  }
-
-  .storyContent h2 {
-    font-size: clamp(2.2rem, 9vw, 3.6rem);
   }
 
   .quoteSection blockquote {
