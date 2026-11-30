@@ -18,19 +18,9 @@ const items: FlexCarouselItem[] = [
     title: "Moto Commerce",
   },
   {
-    src: "/images/convert_co/image.webp",
-    alt: "Puma Classic Court product page with blue sneakers and an open shopping cart.",
-    title: "Sneaker Storefront",
-  },
-  {
     src: "/images/convert_co/mockup.webp",
     alt: "Pink-background phone mockups presenting the WEDKO gift and stationery shopping app.",
     title: "WEDKO Mobile",
-  },
-  {
-    src: "/images/convert_co/group-2.webp",
-    alt: "Blue and violet mossy landscape with the Convert and Co circular gradient mark above the hills.",
-    title: "Convert & Co",
   },
   {
     src: "/images/portfolio/zipo-mockup.webp",
