@@ -1,5 +1,5 @@
 import "./PostHeroSections.css";
-import { FormEvent, useState, type ReactNode } from "react";
+import { FormEvent, useEffect, useRef, useState, type ReactNode } from "react";
 import FigmaServiceCard from "./FigmaServiceCard";
 import PromoTicket from "./PromoTicket";
 import { Link } from "react-router-dom";
@@ -14,6 +14,8 @@ const assetUrl = (path: string) => {
 };
 
 const FEATURE_IMAGE = new URL("../../new.jpg", import.meta.url).href;
+const SHOWREEL_VIDEO = assetUrl("videos/storefront-showreel.webm");
+const SHOWREEL_POSTER = assetUrl("videos/storefront-showreel-poster.webp");
 
 const PROJECTS = [
   {
@@ -75,6 +77,54 @@ type PostHeroSectionsProps = {
   showPortfolio?: boolean;
   afterLogo?: ReactNode;
 };
+
+function ShowreelSection() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !reducedMotion.matches) {
+          void video.play().catch(() => undefined);
+        } else {
+          video.pause();
+        }
+      },
+      { rootMargin: "300px 0px", threshold: 0.05 },
+    );
+
+    observer.observe(video);
+    return () => {
+      observer.disconnect();
+      video.pause();
+    };
+  }, []);
+
+  return (
+    <section className="showreelSection" aria-label="Selected storefront showreel">
+      <div className="showreelFrame">
+        <video
+          ref={videoRef}
+          className="showreelVideo"
+          poster={SHOWREEL_POSTER}
+          muted
+          loop
+          playsInline
+          controls
+          preload="none"
+          width="1440"
+          height="952"
+        >
+          <source src={SHOWREEL_VIDEO} type="video/webm" />
+        </video>
+      </div>
+    </section>
+  );
+}
 
 export default function PostHeroSections({
   showPortfolio = true,
@@ -157,6 +207,8 @@ export default function PostHeroSections({
         </div>
         <Link className="projectsAllLink" to="/work">View all case studies <span>↗</span></Link>
       </section>}
+
+      <ShowreelSection />
 
       <section className="logoSection" id="clients" aria-label="Selected clients">
         <div className="logoSectionIntro">

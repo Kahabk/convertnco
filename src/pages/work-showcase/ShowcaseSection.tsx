@@ -28,11 +28,6 @@ const items: FlexCarouselItem[] = [
     title: "WEDKO Mobile",
   },
   {
-    src: "/images/convert_co/wedko.webp",
-    alt: "WEDKO gift and stationery app design board with mobile screens, mockups, and a color palette.",
-    title: "WEDKO Design System",
-  },
-  {
     src: "/images/convert_co/group-2.webp",
     alt: "Blue and violet mossy landscape with the Convert and Co circular gradient mark above the hills.",
     title: "Convert & Co",
