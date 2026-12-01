@@ -3,8 +3,6 @@ import FlexCarousel, { type FlexCarouselItem } from "@/components/FlexCarousel";
 import Headline from "@/src/components/Headline";
 import styles from "./WorkShowcase.module.css";
 
-const zipoProductScene = new URL("../../../Scene 1.webp", import.meta.url).href;
-
 const items: FlexCarouselItem[] = [
   {
     src: "/images/portfolio/mpr-sportswear.webp",
@@ -27,12 +25,6 @@ const items: FlexCarouselItem[] = [
     alt: "Desktop monitor displaying the Zipo sneaker storefront with a purple shoe hero, product grid, and open shopping cart drawer.",
     title: "Zipo",
     subtitle: "E-commerce Storefront",
-  },
-  {
-    src: zipoProductScene,
-    alt: "Zipo Nike Street Flex product page displayed across a folding laptop in a softly lit studio scene.",
-    title: "Zipo Product Experience",
-    subtitle: "E-commerce Product Design",
   },
   {
     src: "/images/portfolio/potted-head-ui-showcase.webp",

@@ -15,11 +15,6 @@ const imagePresentation: Record<
     height: 1095,
     mobileImage: "/images/portfolio/zipo-mockup-mobile.webp",
   },
-  "zipo-secondary": {
-    width: 1920,
-    height: 1440,
-    mobileImage: "/images/portfolio/zipo-product-scene-mobile.webp",
-  },
   "potted-head-primary": {
     width: 2796,
     height: 1657,

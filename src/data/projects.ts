@@ -12,7 +12,6 @@ export type PortfolioProject = {
   caseUrl?: string;
 };
 
-const zipoProductScene = new URL("../../Scene 1.webp", import.meta.url).href;
 export const projects: PortfolioProject[] = [
   {
     id: "mpr-sportswear",
@@ -31,8 +30,6 @@ export const projects: PortfolioProject[] = [
     tags: ["Shopify", "Custom Theme", "UI/UX"],
     image: "/images/portfolio/zipo-mockup.webp",
     imageAlt: "Zipo sneaker storefront displayed on a desktop monitor",
-    secondaryImage: zipoProductScene,
-    secondaryImageAlt: "Zipo Nike Street Flex product page displayed across a folding laptop in a softly lit studio scene",
     liveUrl: "#",
     caseUrl: "#",
   },
